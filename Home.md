@@ -1,1 +1,4 @@
-Welcome to the swg5 wiki!
+SWG5のまとめWikiです。
+
+定例会議議事録
+* [[2020年11月27日定例]]
